@@ -3,31 +3,37 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Abdulbasit Bello - Mechatronics Engineer specializing in AI, Embedded Systems, and Renewable Energy" />
-    <title>Abdulbasit Bello - Mechatronics Engineer</title>
+    <meta name="description" content="Abdulbasit Bello, AI and Machine Learning Engineer in Nigeria. Voice agents, speech tools for Nigerian languages and machine learning apps." />
+    <title>Abdulbasit Bello - AI &amp; Machine Learning Engineer</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
     <nav class="navbar">
       <div class="nav-container">
-        <h2 class="logo">Abdulbasit Bello</h2>
-        <a href="https://www.linkedin.com/in/abdulbasit-bello-3a883b228/" target="_blank" class="nav-link">LinkedIn</a>
+        <a href="#top" class="logo">Abdulbasit Bello</a>
+        <div class="nav-links">
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
       </div>
     </nav>
 
-    <header class="hero">
+    <header class="hero" id="top">
       <div class="hero-content">
         <div class="profile-image-wrapper">
-          <div class="profile-image"></div>
+          <!-- To use a photo: save it as public/images/profile.jpg and replace AB with
+               <img src="/images/profile.jpg" alt="Abdulbasit Bello" /> -->
+          <div class="profile-image">AB</div>
         </div>
         <div class="hero-text">
           <h1>Abdulbasit Bello</h1>
-          <p class="headline">Mechatronics Engineer | AI & Embedded Systems | Renewable Energy | Sustainable Development</p>
-          <p class="location">Minna, Niger State, Nigeria</p>
-          <p class="connections">500+ LinkedIn Connections</p>
+          <p class="headline">AI &amp; Machine Learning Engineer | Voice Agents | Speech &amp; LLM Apps</p>
+          <p class="location">Nigeria, open to remote work</p>
           <div class="hero-buttons">
-            <a href="https://github.com/Bignbello" target="_blank" class="btn btn-primary">GitHub</a>
-            <a href="https://www.linkedin.com/in/abdulbasit-bello-3a883b228/" target="_blank" class="btn btn-secondary">LinkedIn</a>
+            <a href="#projects" class="btn btn-primary">See my projects</a>
+            <a href="https://github.com/Ziggiphase" target="_blank" rel="noopener" class="btn btn-secondary">GitHub</a>
           </div>
         </div>
       </div>
@@ -36,36 +42,96 @@
     <main class="container">
       <section class="section about">
         <h2>About Me</h2>
-        <p>A motivated and innovative professional with strong expertise in mechatronics engineering, artificial intelligence, and embedded systems. Passionate about developing renewable energy solutions and advancing sustainable development with a commitment to STEM education and community engagement.</p>
+        <p>I build AI that people can use: voice and chat agents, speech tools for Nigerian languages, and models trained on messy real-world data. I take projects from raw data to a working app, and I teach data science along the way.</p>
       </section>
 
-      <section class="section experience">
+      <section class="section projects" id="projects">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <img src="/images/voice.svg" alt="A spoken complaint about a lost bag turned into a ticket for the baggage desk" loading="lazy" />
+            <div class="project-body">
+              <h3>Airline Voice Agent</h3>
+              <p>Listens to airline feedback in English mixed with Yoruba, Swahili or Amharic, files a ticket with the right desk and replies out loud. Built for the MLC (Africa) x Intron Agentic Voice AI Challenge, with 34 automated tests.</p>
+              <p class="tech">Python, OpenAI, Intron Sahara, SQLite, Gradio</p>
+              <div class="project-links">
+                <a href="https://github.com/Ziggiphase/Airline-Voice-Agent" target="_blank" rel="noopener" class="btn btn-small btn-primary">View code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="/images/forr.jpg" alt="Forr home page showing a sales chat with a payment link" loading="lazy" />
+            <div class="project-body">
+              <h3>Forr</h3>
+              <p>An AI sales agent for small businesses on WhatsApp and Telegram. It answers from the shop's own catalogue, sends Paystack payment links and hands over to a person when needed. I'm the founder and only engineer.</p>
+              <p class="tech">Next.js, FastAPI, PostgreSQL, LangGraph, Twilio</p>
+              <div class="project-links">
+                <a href="https://forr-phi.vercel.app/" target="_blank" rel="noopener" class="btn btn-small btn-primary">Visit site</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="/images/property.jpg" alt="Property price estimator showing an estimate for a four-bedroom duplex in Lekki" loading="lazy" />
+            <div class="project-body">
+              <h3>Nigerian Property Price Estimator</h3>
+              <p>Estimates sale prices and rents in Lagos, Abuja, Oyo and Ogun. I scraped about 58,800 listings and compared four models. The best cut the error for sales from 1.01 to 0.56 (RMSE, log price) against a simple baseline.</p>
+              <p class="tech">LightGBM, scikit-learn, Flask, Docker, AWS</p>
+              <div class="project-links">
+                <a href="http://propertypro-ng.eu-north-1.elasticbeanstalk.com" target="_blank" rel="noopener" class="btn btn-small btn-primary">Try it</a>
+                <a href="https://github.com/Ziggiphase/ml-real-estate-valuation" target="_blank" rel="noopener" class="btn btn-small btn-secondary">View code</a>
+              </div>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="/images/trail.jpg" alt="Trail dashboard with a daily goal, weekly chart and activity squares" loading="lazy" />
+            <div class="project-body">
+              <h3>Trail</h3>
+              <p>A Windows app that counts the time you spend in your work apps and shows it as a trail of green squares. It has accounts, cloud sync, an installer and automatic updates.</p>
+              <p class="tech">Python, Supabase, GitHub Actions</p>
+              <div class="project-links">
+                <a href="https://ziggiphase.github.io/trail/" target="_blank" rel="noopener" class="btn btn-small btn-primary">Visit site</a>
+                <a href="https://github.com/Ziggiphase/trail" target="_blank" rel="noopener" class="btn btn-small btn-secondary">View code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+        <h3>More projects</h3>
+        <ul class="plain-list">
+          <li><a href="https://github.com/Ziggiphase/Vorge-Bluechip-DSN-2026" target="_blank" rel="noopener">Vorge</a>: simulates how a given customer would review a new product, using three LLM steps</li>
+          <li><a href="https://github.com/Ziggiphase/Pesa_ASR" target="_blank" rel="noopener">Pesa ASR</a>: transcribes and translates Yoruba, Igbo and Hausa speech</li>
+          <li><a href="https://github.com/Ziggiphase/Churn" target="_blank" rel="noopener">Churn predictor</a>: estimates how likely a telecom customer is to leave</li>
+          <li><a href="https://github.com/Ziggiphase/Indabax" target="_blank" rel="noopener">Low-cost air sensors</a>: estimates CO₂ from cheap sensor readings</li>
+        </ul>
+      </section>
+
+      <section class="section experience" id="experience">
         <h2>Professional Experience</h2>
         <div class="timeline">
           <div class="timeline-item">
             <div class="timeline-marker"></div>
             <div class="timeline-content">
-              <h3>Member</h3>
-              <p class="org">IEEE FUTA AI Student Chapter</p>
-              <p class="date">Jul 2023 - Present</p>
+              <h3>Data Science Instructor</h3>
+              <p class="org">Notzero Innovation Hub</p>
+              <p class="date">May 2026 - Present</p>
+              <p class="details">Teach two cohorts of 25 students, from fundamentals to complete projects.</p>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-marker"></div>
             <div class="timeline-content">
-              <h3>Student Member</h3>
-              <p class="org">NAIMERS FUTA Chapter - Abeokuta</p>
-              <p class="date">Jan 2021 - Present</p>
-              <p class="details">Nigerian Society for Engineering Students</p>
+              <h3>Machine Learning Engineer and Data Science Instructor</h3>
+              <p class="org">ACAIR</p>
+              <p class="date">Mar 2026 - Apr 2026</p>
+              <p class="details">Automated data collection and admin work with Python, Zapier and webhooks, and taught introductory Python and machine learning.</p>
             </div>
           </div>
           <div class="timeline-item">
             <div class="timeline-marker"></div>
             <div class="timeline-content">
-              <h3>Machine Learning Intern</h3>
-              <p class="org">Gouldy Tech/Lyson Hanadan</p>
-              <p class="date">Nov 2021 - Dec 2022</p>
-              <p class="details">Remote position</p>
+              <h3>Freelance Machine Learning Engineer</h3>
+              <p class="org">Self-employed</p>
+              <p class="date">2023 - Present</p>
+              <p class="details">Speech recognition, medical imaging, depth estimation and price prediction projects.</p>
             </div>
           </div>
         </div>
@@ -74,65 +140,77 @@
       <section class="section education">
         <h2>Education</h2>
         <div class="education-box">
-          <h3>Bachelor of Engineering - Mechatronics, Robotics & Automation</h3>
+          <h3>Bachelor of Engineering - Mechatronics Engineering</h3>
           <p class="school">Federal University of Technology Minna</p>
-          <p class="date">2019 - 2025</p>
-          <p class="details">Specializations: Computer Vision, MATLAB, Machine Learning</p>
+          <p class="date">2020 - 2025</p>
+          <p class="details">CGPA 4.24/5.0 (Second Class Upper)</p>
         </div>
       </section>
 
       <section class="section volunteering">
-        <h2>Volunteering & Leadership</h2>
+        <h2>Volunteering &amp; Leadership</h2>
         <div class="volunteer-box">
           <h3>Lead Tutor</h3>
-          <p class="org">CSS School of Engineering (FUTA Chapter)</p>
-          <p class="date">May 2021 - Sep 2022</p>
-          <p class="details">Provided programming language tutoring and mentorship in machine learning and data sciences to students and beginners.</p>
+          <p class="org">Data Science Nigeria (FUTMinna Chapter) and FUTMinna</p>
+          <p class="date">2020 - 2025</p>
+          <p class="details">Taught Python, machine learning and core sciences to more than 150 students.</p>
+        </div>
+        <div class="volunteer-box">
+          <h3>She Inspire Camp</h3>
+          <p class="date">2025</p>
+          <p class="details">Helped run a 10-day camp that introduced about 80 children to basic AI and drones.</p>
         </div>
       </section>
 
       <section class="section skills">
         <h2>Key Skills</h2>
         <div class="skills-grid">
-          <div class="skill-tag">Mechatronics</div>
-          <div class="skill-tag">AI & Machine Learning</div>
-          <div class="skill-tag">Embedded Systems</div>
           <div class="skill-tag">Python</div>
-          <div class="skill-tag">MATLAB</div>
-          <div class="skill-tag">Robotics</div>
+          <div class="skill-tag">Machine Learning</div>
+          <div class="skill-tag">LLM Agents</div>
+          <div class="skill-tag">Speech Recognition</div>
           <div class="skill-tag">Computer Vision</div>
-          <div class="skill-tag">Sustainable Technology</div>
-          <div class="skill-tag">Renewable Energy</div>
-          <div class="skill-tag">STEM Education</div>
+          <div class="skill-tag">NLP</div>
+          <div class="skill-tag">PyTorch</div>
           <div class="skill-tag">Scikit-learn</div>
-          <div class="skill-tag">Data Science</div>
-          <div class="skill-tag">Automation Engineering</div>
-          <div class="skill-tag">Problem Solving</div>
-          <div class="skill-tag">Team Leadership</div>
-          <div class="skill-tag">Technical Mentoring</div>
+          <div class="skill-tag">LightGBM</div>
+          <div class="skill-tag">Hugging Face</div>
+          <div class="skill-tag">LangGraph</div>
+          <div class="skill-tag">FastAPI</div>
+          <div class="skill-tag">SQL</div>
+          <div class="skill-tag">Docker</div>
+          <div class="skill-tag">AWS</div>
+          <div class="skill-tag">MATLAB</div>
         </div>
       </section>
 
       <section class="section certifications">
-        <h2>Certifications</h2>
+        <h2>Awards &amp; Certifications</h2>
         <div class="cert-box">
-          <p>Digital For All Challenge 2.0 Certificate</p>
+          <ul class="plain-list">
+            <li>2nd Runner-up, Hackade-1.2 Grad School ML Challenge, Zindi (2024)</li>
+            <li>AWS AI/ML Scholar (2024)</li>
+            <li>LangChain Essentials, LangChain Academy (2025)</li>
+            <li>Supervised Learning with Scikit-Learn, DataCamp (2025)</li>
+            <li>3MTT AI/ML Certificate, Cohort 3 (2025)</li>
+            <li>AWS Machine Learning Foundations, Udacity (2024)</li>
+          </ul>
         </div>
       </section>
 
-      <section class="section cta">
+      <section class="section cta" id="contact">
         <h2>Let's Connect</h2>
-        <p>Interested in collaborating on AI, mechatronics, or sustainable technology projects? Feel free to reach out!</p>
+        <p>I'm looking for AI engineer, machine learning and data science roles.</p>
+        <p><a class="email" href="mailto:bellobasit790@gmail.com">bellobasit790@gmail.com</a></p>
         <div class="cta-buttons">
-          <a href="https://www.linkedin.com/in/abdulbasit-bello-3a883b228/" target="_blank" class="btn btn-primary">Connect on LinkedIn</a>
-          <a href="https://github.com/Bignbello" target="_blank" class="btn btn-secondary">View GitHub</a>
+          <a href="https://www.linkedin.com/in/abdulbasit-bello-3a883b228/" target="_blank" rel="noopener" class="btn btn-primary">Connect on LinkedIn</a>
+          <a href="https://github.com/Ziggiphase" target="_blank" rel="noopener" class="btn btn-secondary">View GitHub</a>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <p>&copy; 2024 Abdulbasit Bello. All rights reserved.</p>
-      <p class="built-with">Built on Bolt</p>
+      <p>&copy; 2026 Abdulbasit Bello. All rights reserved.</p>
     </footer>
   </body>
 </html>
