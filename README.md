@@ -23,4 +23,6 @@ The finished site goes into `dist`.
 
 - Text and projects: `index.html`
 - Colours and layout: `style.css`
-- Screenshots: `public/images`
+- Light and dark theme button: `main.js`
+- Photo and screenshots: `public/images`
+- CV: `public/Abdulbasit_Bello_CV.pdf`
